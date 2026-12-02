@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+755e3e8c20a4753b6a36559eae966082314028077cb73a404b7e4f3b94eeeccc  sc_cam4_recommended_win_lin_v1.0.0.zip
+734eae2d8c341316d009ab782c8d4aedaa70c88e38d6071fdcd5c3b069d34c68  install_cam4_recommended.ps1
